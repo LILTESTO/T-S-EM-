@@ -216,11 +216,11 @@ if Currentgame == "Game" then
 	elseif dataCFG["FarmMode"] == "g" then
 		local targetMap
 
-           --     if Lvl.Value >= 60 then
-		    targetMap = "Dead AHead"
-		--else
-		--    targetMap = "Dead Ahead"
-		--end
+                if Lvl.Value >= 60 then
+		    targetMap = "Simplicity"
+		else
+		    targetMap = "Wrecked Battlefield"
+		end
 		
 		local VIPButton = LocalPlayer.PlayerGui:WaitForChild("ReactUniversalSettings"):WaitForChild("window"):WaitForChild("scrollingFrame"):WaitForChild("Unknown"):WaitForChild("Auto Skip"):WaitForChild("button")
 		local stands = workspace:WaitForChild("IntermissionLobby"):WaitForChild("Boards")	
