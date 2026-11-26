@@ -216,11 +216,11 @@ if Currentgame == "Game" then
 	elseif dataCFG["FarmMode"] == "g" then
 		local targetMap
 
-                if Lvl.Value >= 60 then
+           --     if Lvl.Value >= 60 then
 		    targetMap = "Simplicity"
-		else
-		    targetMap = "Dead Ahead"
-		end
+		--else
+		--    targetMap = "Dead Ahead"
+		--end
 		
 		local VIPButton = LocalPlayer.PlayerGui:WaitForChild("ReactUniversalSettings"):WaitForChild("window"):WaitForChild("scrollingFrame"):WaitForChild("Unknown"):WaitForChild("Auto Skip"):WaitForChild("button")
 		local stands = workspace:WaitForChild("IntermissionLobby"):WaitForChild("Boards")	
@@ -271,12 +271,12 @@ if Currentgame == "Game" then
 				    }
 		                else
 		    		    getgenv().TDSMacro = {
-    					autoskip = true,
-    					SellAllTower = true,
-    					AtWave = 16,
-    					macroURL = "https://raw.githubusercontent.com/LILTESTO/T-S-EM-/refs/heads/main/3oлdv2",
-    					replay = true,
-				     }
+					    autoskip = true,
+					    SellAllTower = true,
+					    AtWave = 28,
+					    macroURL = "https://raw.githubusercontent.com/LILTESTO/T-S-EM-/refs/heads/main/1dsExPF4pM",
+					    replay = true,
+					}
 				end
 
 				local suc, err = loadstring(game:HttpGet("https://raw.githubusercontent.com/LILTESTO/T-S-EM-/refs/heads/main/1дCЕx4LLIплE"))()
