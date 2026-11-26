@@ -217,7 +217,7 @@ if Currentgame == "Game" then
 		local targetMap
 
            --     if Lvl.Value >= 60 then
-		    targetMap = "Simplicity"
+		    targetMap = "Winter Abyss"
 		--else
 		--    targetMap = "Dead Ahead"
 		--end
