@@ -106,7 +106,8 @@ local function TpToGame(mode) -- coin | gem | lobby
 		if Lvl.Value >= 60 then
                     RF:InvokeServer("Multiplayer","v2:start",{difficulty = "Frost", mode = "survival", count = 1})
                 else
-		    RF:InvokeServer("Multiplayer","v2:start",{difficulty = "Molten", mode = "survival", count = 1})
+		    --RF:InvokeServer("Multiplayer","v2:start",{difficulty = "Molten", mode = "survival", count = 1})
+			RF:InvokeServer("Multiplayer","v2:start",{difficulty = "Fallen", mode = "survival", count = 1})
 		end
 
         elseif mode == "win" then
